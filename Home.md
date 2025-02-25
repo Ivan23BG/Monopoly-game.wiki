@@ -4,12 +4,12 @@ This Wiki contains all the information you need to get started with the Monopoly
 
 ## Table of Contents
 
-- [Getting Started](https://github.com/your-username/your-repo/wiki/Getting-Started)
-- [Usage](https://github.com/your-username/your-repo/wiki/Usage)
-- [Contributing](https://github.com/your-username/your-repo/wiki/Contributing)
-- [Architecture](https://github.com/your-username/your-repo/wiki/Architecture)
-- [API Documentation](https://github.com/your-username/your-repo/wiki/API-Documentation)
-- [FAQ](https://github.com/your-username/your-repo/wiki/FAQ)
+- [Getting Started](https://github.com/Ivan23BG/Monopoly-game/wiki/Getting-Started)
+- [Usage](https://github.com/Ivan23BG/Monopoly-game/wiki/Usage)
+- [Contributing](https://github.com/Ivan23BG/Monopoly-game/wiki/Contributing)
+- [Architecture](https://github.com/Ivan23BG/Monopoly-game/wiki/Architecture)
+- [API Documentation](https://github.com/Ivan23BG/Monopoly-game/wiki/API-Documentation)
+- [FAQ](https://github.com/Ivan23BG/Monopoly-game/wiki/FAQ)
 
 ## Overview
 
@@ -24,4 +24,4 @@ The Monopoly Game project is a digital version of the classic board game Monopol
 
 ## Getting Started
 
-To get started with the project, check out the [Getting Started](https://github.com/your-username/your-repo/wiki/Getting-Started) page.
+To get started with the project, check out the [Getting Started](https://github.com/Ivan23BG/Monopoly-game/wiki/Getting-Started) page.
